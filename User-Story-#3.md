@@ -1,0 +1,1 @@
+As a user i want to be able to see my attack history and where my ships are located, along with where my opponent has attacked
