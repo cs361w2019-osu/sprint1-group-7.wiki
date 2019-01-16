@@ -1,0 +1,1 @@
+As a user I want to be able to be able to attack my opponents battleship
