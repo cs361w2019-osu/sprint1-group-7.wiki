@@ -1,1 +1,1 @@
-As a user I want to be able to accurately place a battleship
+As a Battleships player I want to be able to accurately place a battleship on the board so that I can set up the game and play against my opponent.
