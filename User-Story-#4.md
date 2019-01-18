@@ -1,4 +1,4 @@
-As a Battleships player, I would like my opponent to be able to attack me in an immediately valid way each turn so that I can play the game against a challenging opponent.
+As a Battleships player, I would like my opponent to be able to place ships in an immediately valid way each turn so that the game can be properly set up.
 
 Acceptance test:
 
