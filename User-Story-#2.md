@@ -1,1 +1,1 @@
-As a user I want to be able to be able to attack my opponents battleship
+As a user I want to be able to be able to attack my opponents battleship so that I can potentially destroy their ships and win the game.
