@@ -1,1 +1,1 @@
-As a user i want to be able to see my attack history and where my ships are located, along with where my opponent has attacked
+As a user i want to be able to see my attack history and where my ships are located, along with where my opponent has attacked so that I can understand the state of the game board at any given time.
