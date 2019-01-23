@@ -1,0 +1,1 @@
+A user should be able to place ships and attacks. The opponents ships should also be placed and be invisible to the user. The opponent places ships and attacks randomly. The ui will remain unchanged and the product will be at it's minimum viable state.
