@@ -1,0 +1,1 @@
+We have decided to design the application for a 16:9 desktop monitor or laptop screen. So far, we have decided for the input to be primarily mouse input rather than keyboard or touch.
