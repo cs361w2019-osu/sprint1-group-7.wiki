@@ -1,0 +1,1 @@
+The board will have a simple background animation
