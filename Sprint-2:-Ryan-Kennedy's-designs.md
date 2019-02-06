@@ -1,0 +1,3 @@
+pdf's of designs located at...
+
+`https://github.com/cs361w2019-osu/sprint1-group-7/tree/master/WIki%20resources`
