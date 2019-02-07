@@ -1,3 +1,5 @@
+Check the Sprint 2: Usability Analysis Wiki page for an analysis of this design's usability with regards to Nielsen's 5 quality components of usability.
+
 For our final design, we will incorporate elements from Jinning's designs 2 and 3, as well as a single element present in all of Alexander's designs.
 
 From Jinning's design #2, it will have a background animation. It should be a simple animation with not a lot going on; perhaps simply a moving animated ocean.
@@ -12,8 +14,14 @@ It will be a vertical display as the game is generally played, with the opponent
 
 Game states:
 
-Set up: No buttons for ship selection, simply forced to place ships in predetermined order. After setting ships, state switches to gameplay mode.
+Set up / blank: http://i66.tinypic.com/2cwmura.jpg
 
-Gameplay: Clicking a spot highlights as per the default design. Blue means miss, gold means hit.
+No buttons for ship selection, simply forced to place ships in predetermined order. After setting ships, state switches to gameplay mode. The boards and the vertical ship orientation selection checkbox are the only interactable UI elements.
 
-Error state: When the server returns a status other than 200 / OK, the error will be displayed by a javascript alert at the top of the browser.
+Gameplay: http://i65.tinypic.com/16asnfc.jpg
+
+Clicking a spot highlights as per the default design. Blue means miss, gold means hit.
+
+Error: http://i68.tinypic.com/xpr8ds.jpg
+
+When the server returns a status other than 200 / OK, the error will be displayed by a javascript alert at the top of the browser.
